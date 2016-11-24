@@ -47,17 +47,17 @@ Return all existing stubs for service with {id}
 Create stub for service
 
 
-{ 
-  	request: {
-path: “/memberVideos”,
-  		method : “POST”
-	},
-  	response: {
- body: “{test: ‘test’}”,
-status: 200,
-		headers:  []
-	}
-}
+`{ `
+  	`request: {`
+                `path: “/memberVideos”,`
+  		`method : “POST”`
+	`},`
+  	`response: {`
+                `body: “{test: ‘test’}”,`
+                `status: 200,`
+		`headers:  []`
+	`}`
+`}`
 
 **DELETE**
 Delete stub
