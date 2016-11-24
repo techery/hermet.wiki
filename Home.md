@@ -1,20 +1,22 @@
-Techery proxy service
+# Techery proxy service
 
-Core principles:
+## Core principles:
 QA team define all necessary services that should be proxied in the Proxy service. After that all .env configs should be changed with new proxy urls. In this state our environment will work as is without changes.
 If one of external services works incorrectly, we can stub it without reloading our main application or its microservices.
 In future will be possible to create checks for endpoints that will notify about incorrect contract form third party services.
 
 
-API description: 
+## API description: 
 
 
-/services (or /rules ?)
+### **/services (or /rules ?)**
 
-GET
+**GET**
+
 Return all existing services in the proxy.
 
-POST
+**POST**
+
 Create a proxy rule for new service.
 {
 name: "merchant-service-preprod",
@@ -23,28 +25,25 @@ targetUrl: "http://techery-dt-preprod.techery.io:3020"
 }
 
 
-/services/{id}
+### /services/{id}
 
 
-GET
+**GET**
 Return detailed information about proxy rule with provided {id}.
 
-
-PUT
+**PUT**
 Update proxy rule
 
-
-DELETE
+**DELETE**
 Remove rule
 
 
-/services/{id}/stubs
+### /services/{id}/stubs
 
-GET
+**GET**
 Return all existing stubs for service with {id}
 
-
-POST
+**POST**
 Create stub for service
 
 
@@ -60,6 +59,5 @@ status: 200,
 	}
 }
 
-
-DELETE
+**DELETE**
 Delete stub
